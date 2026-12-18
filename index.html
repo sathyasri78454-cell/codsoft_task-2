@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud Data Deduplication</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">CODSOFT · TASK 2</p>
+      <h1>🔎 Cloud Data Deduplication</h1>
+      <p>Store verified student records and prevent duplicate email addresses.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Account</h2>
+      <div class="grid">
+        <input id="email" type="email" placeholder="Email address">
+        <input id="password" type="password" placeholder="Password">
+      </div>
+      <button id="signupBtn">Sign up</button>
+      <button id="loginBtn" class="secondary">Log in</button>
+      <button id="logoutBtn" class="light">Log out</button>
+      <p id="authStatus" class="status">Please log in to manage records.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Add student record</h2>
+      <form id="studentForm">
+        <input id="studentName" placeholder="Student name" required maxlength="80">
+        <input id="studentEmail" type="email" placeholder="Student email" required maxlength="150">
+        <input id="department" placeholder="Department" required maxlength="80">
+        <button type="submit">Validate and save</button>
+      </form>
+      <p id="message" class="status"></p>
+    </section>
+
+    <section class="panel">
+      <div class="list-heading">
+        <h2>Unique records</h2>
+        <button id="refreshBtn" class="secondary">Refresh</button>
+      </div>
+      <div id="recordList">Log in to view records.</div>
+    </section>
+    <footer>Learning project · Supabase Database</footer>
+  </main>
+</body>
+</html>
